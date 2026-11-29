@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">MaxPay</string>
+    <string name="brand_name">MaxPay</string>
+    <string name="brand_tagline">UPI Native Third-Party Payment for Agents</string>
+    <string name="brand_sub_tagline">Unlimited Orders, Unlimited Amount</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_buy">Buy</string>
+    <string name="nav_upi">UPI</string>
+    <string name="nav_team">Team</string>
+    <string name="nav_mine">Mine</string>
+    <string name="login_title">Login</string>
+    <string name="register_title">Register</string>
+    <string name="save_password">Save Password</string>
+    <string name="forgot_password">Forgot password</string>
+    <string name="agree_privacy">Agree</string>
+    <string name="user_privacy_agreement">"User Privacy Agreement"</string>
+    <string name="already_have_account">Already have an account, Go login</string>
+    <string name="no_account_register">Don\'t have an account? Register now</string>
+    <string name="my_itoken">My IToken</string>
+    <string name="exchange_rate_info">1 Rs = 1 IToken, 1 USDT ≈ 108.2 IToken</string>
+    <string name="night_ratio_notice">Night-Time Buy Ratio Increased to 3.0%</string>
+    <string name="upi_relink_warning">Changed your UPI ID? Please relink right away.</string>
+    <string name="customer_service">Customer Service</string>
+    <string name="app_version">APP Version : 2.6.0</string>
+</resources>
